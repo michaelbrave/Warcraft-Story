@@ -1,0 +1,32 @@
+Chapter 2: First Blood
+The wolves came at them in a coordinated pack, just like the troggs had. Grimli's hunter instincts screamed that this was wrong—valley wolves were usually solitary, desperate scavengers, not organized predators. But there was no time to ponder the implications as the lead alpha, a beast nearly as large as a pony, charged straight for Penny Brightbolt.
+The young gnome mage panicked, her spell fizzling into harmless sparks as she stumbled backward. Grimli's rifle cracked, the bullet taking the wolf in the shoulder and spinning it aside, but not before its claws raked across Penny's arm.
+"Form up!" Thorek bellowed, his warrior training taking over. "Fighters front, spellcasters back!" He moved with purpose, axe already swinging, felling a stunned wolf with a brutal downward blow. "This isn't a training exercise anymore! Move together or die alone!"
+But their formation was chaos. Dain and his followers moved one direction while Thorek's group moved another. Squeaky Gearspark, trying to outshine Pip, launched a frost bolt that nearly hit Borin Hammerfist instead of the wolf flanking them.
+"This is madness!" Mora Ironshield shouted, her healing light flickering uncertainly between wounded allies. "We need proper order!"
+A second wolf leaped for Wizbang, the overconfident gnome rogue. The little warrior tried to dodge but misjudged the beast's reach. Its jaws clamped down on his shoulder with a wet crunch. His scream echoed across the valley.
+Grimli had seen enough. These weren't ordinary wolves—their eyes held an intelligence that spoke of dark influence, and their tactics were too coordinated. "Fizzbang!" he called to the warlock. "Can you sense what's controlling them?"
+The gnome's eyes widened as he extended his magical senses. "Fear magic," he hissed. "Old fear magic. These beasts are being driven to desperation by something ancient. It's like a whisper on the wind, a gnawing cold that makes my teeth ache."
+Another rifle shot dropped a second wolf, but more emerged from the treeline. Grimli counted at least eight now, their formation tightening like a noose around the survivors.
+"Brenna, get Wizbang stabilized!" Thorek commanded, already moving to cover Penny. "Everyone else, circle formation! Don't let them separate us!"
+For a moment, it worked. Pip's flames scorched two wolves that got too close, while Nessa darted between the beasts, her daggers finding vital spots with practiced precision. Even some of their rivals began working together—Dain's paladin hammer crushed a wolf's skull while Squeaky provided covering fire.
+But then Bella Brewbelly, the dwarf priest who'd been sampling the cooking wine instead of focusing on the battle, stumbled at the worst possible moment. Her heal went wide, missing Wizbang entirely as a fourth wolf's jaws found his throat.
+The gnome rogue's eyes went wide with surprise before going dark forever.
+"No!" Penny screamed, her magic finally igniting in grief and rage. Her misdirected fireball exploded among the wolves, but also caught the edge of Tog the Slow, who'd apparently been unconscious rather than dead, hidden in the shadows of a fallen log. His final scream was mercifully brief.
+In the chaos that followed, with half the group trying to put out fires and the other half fighting the remaining wolves, Grimli found himself face-to-face with the pack's remaining alpha. This beast was different—larger than the others, with scars that spoke of many battles and eyes that held unmistakable intelligence. The wolf studied him for a long moment, as if weighing his worth. Then, impossibly, it nodded once and melted back into the forest, the surviving members of its pack following.
+When the smoke cleared, three more of their companions lay dead in the snow. The survivors—now twelve instead of fifteen—stared at each other with the hollow eyes of those who'd tasted real combat for the first time.
+"Well," Thorek said finally, wiping blood from his axe. "Now we know we can fight. Question is, can we learn to do it properly before something worse finds us?"
+Brenna stepped forward, her gentle face etched with sorrow. "Thorek, how can you be so cold? They were our friends, our fellow trainees!"
+Mora added, her voice sharp, "Can't the Light revive them? Surely, as priests and paladins, we can—"
+"No," Borin Hammerfist interjected, looking pale. "Not... not from this. Not yet. We aren't strong enough. Our powers are too raw. Besides, The Light feels... distant here, tainted almost."
+A tense silence fell, broken only by the crackle of Pip's fire. The initial shock began to give way to anger, and accusing glances were exchanged.
+"This wouldn't have happened if you lot had just listened!" Dain spat, gesturing at Thorek's group.
+"If you hadn't been so worried about your own glory!" Pip shot back, sparks flying from his fingertips.
+Grimli slammed the butt of his rifle onto the ground, the sharp crack echoing. "Enough! You want to know why they died? Because we fought like a bunch of bickering children! Because we couldn't work together! We blame each other, but we are all to blame for not being ready. But that doesn't change the truth—something else is behind this. These weren't just random attacks. So save your anger for the real enemy. We got lucky this time, but don't get cocky. Next time, we might not."
+His words hung in the air, a stark reminder of their collective failure and the larger threat looming over them. The bickering ceased, replaced by a somber understanding.
+Grimli knelt beside a wolf's corpse, studying the strange scars on its hide. They looked almost like runes, carved rather than earned in battle. When he looked up, he found Fizzbang watching him with knowing eyes.
+"You felt it too," the warlock said quietly. "Something's stirring in these mountains. Something old and hungry. It's pulling at the threads of everything."
+Before Grimli could respond, a distant horn echoed from the direction of the blocked tunnel. Three long blasts, followed by silence.
+"Trogg war horn," Thorek identified grimly. "They're organizing for something big."
+As they gathered their dead and what supplies they could salvage, Grimli couldn't shake the feeling that their real education was just beginning. The valley that had once been their training ground was becoming something else entirely—a testing ground where only the strongest, smartest, and most adaptable would survive to see Ironforge again.
+And somewhere in the depths of the trogg-infested tunnels, something ancient was awakening.
